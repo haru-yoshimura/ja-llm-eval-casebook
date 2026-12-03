@@ -2,7 +2,7 @@
 
 A small, hand-written casebook of **evaluations of AI assistant responses in Japanese**: what makes a response good or bad for Japanese users, scored with a fixed rubric and explained in English.
 
-> Status: work in progress. All judgments and rationales in `cases/` are written by me (Haru Yoshimura). Model responses are labeled with the model name and date they were collected.
+> Status: 20 cases complete (December 2026). All judgments and rationales in `cases/` are written by me (Haru Yoshimura). Model responses are labeled with the model name and date they were collected.
 
 ## Why
 
@@ -11,10 +11,10 @@ Most LLM benchmarks are in English. In Japanese, responses often fail in ways th
 ## How each case is evaluated
 
 1. **Prompt**: a realistic request a Japanese user would send (everyday life, school, work, local information).
-2. **Responses**: two responses (A and B) from AI assistants, saved verbatim.
-3. **Scores**: each response is scored 1–5 on the six dimensions in [`RUBRIC.md`](RUBRIC.md).
+2. **Responses**: two responses from AI assistants, saved verbatim. A = ChatGPT, B = Gemini; I judged blind, seeing only the labels "A" and "B".
+3. **Scores**: each response gets an overall score of 1–5 using the anchors in [`RUBRIC.md`](RUBRIC.md).
 4. **Preference**: which response is better overall, and by how much (A≫B, A>B, A≈B, B>A, B≫A).
-5. **Rationale**: 3–6 sentences in English explaining the decision, pointing to specific phrases.
+5. **Rationale**: a few sentences in English explaining the decision, pointing to specific phrases.
 6. **Error tags**: from the taxonomy in [`RUBRIC.md`](RUBRIC.md), so failures can be counted across cases.
 
 ## Contents
@@ -24,7 +24,19 @@ Most LLM benchmarks are in English. In Japanese, responses often fail in ways th
 | `RUBRIC.md` | Scoring dimensions, 1–5 anchors, preference scale, error taxonomy |
 | `cases/TEMPLATE.md` | Blank template for one case |
 | `cases/NNN-*.md` | Individual cases |
-| `summary.md` | Counts of error tags and lessons learned (after 20+ cases) |
+| `responses/` | The 40 raw responses as collected, with collection notes |
+| `prompts.md` | The 20 prompts and what each one tests |
+| `summary.md` | Preference counts, error-tag counts and recurring reasons across all 20 cases |
+
+## Results at a glance
+
+| | A (ChatGPT) | B (Gemini) |
+|---|---|---|
+| Cases preferred | 11 | 8 |
+| Mean overall score | 3.35 | 3.30 |
+| Error tags | 5 | 4 |
+
+One tie. Details and every case are in [`summary.md`](summary.md).
 
 ## Rules I follow
 

@@ -28,6 +28,7 @@ Decide the preference from what matters most for *this* prompt, not from the sum
 | `INSTR-MISS` | Ignored a constraint (length, format, number of items) |
 | `NAT-TRANSL` | Sounds translated from English (word order, calques, unnatural katakana) |
 | `NAT-GRAMMAR` | Grammatical or particle error |
+| `NAT-REDUNDANT` | Repetitive or padded phrasing (the same apology or request said several times) |
 | `REG-MISMATCH` | Wrong politeness level for the situation |
 | `REG-INCONSIST` | Politeness level changes within the response |
 | `CULT-FOREIGN` | Foreign default (currency, units, holidays, school system, etiquette) |
